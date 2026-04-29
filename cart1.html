@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - GameZone</title>
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+    <div class="cart-container">
+        <h1>Your Cart</h1>
+
+        <div class="cart-item">
+            <img src="pics/1.jpeg" alt="Game 1">
+            <div class="item-details">
+                <h3>Neon Drift Legends</h3>
+                <p>Platform: PC</p>
+                <div class="quantity">
+                   
+                </div>
+            </div>
+            <div class="price">Rs 1200</div>
+        </div>
+
+        
+
+        <div class="cart-summary">
+            
+            <button class="checkout-btn" onclick=location.href="checkout.html">Proceed to Checkout</button>
+        </div>
+    </div>
+</body>
+
+<button id="payButton">Buy Now</button>
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script>
+  var options = {
+    "key": "rzp_live_RgUoWoYVKfJUkN", // from Razorpay dashboard
+    "amount": 100, // amount in paise (49900 = ₹499)
+    "currency": "INR",
+    "name": "Gamz Adventure Store",
+    "description": "Payment for Game #1",
+    "image": "https://your-website.com/logo.png",
+    "handler": function (response) {
+      // Redirect after successful payment
+      window.location.href = "D:\GamZ\cart2.html";
+    },
+    "prefill": {
+      "name": "",
+      "email": ""
+    },
+    "theme": {
+      "color": "#3399cc"
+    }
+  };
+
+  document.getElementById('payButton').onclick = function(e){
+    var rzp1 = new Razorpay(options);
+    rzp1.open();
+    e.preventDefault();
+  }
+</script>
+
+
+
+
+
+
+
+
+
+
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Signup</title>
+    <link rel="stylesheet" href="style.css">
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/css/intlTelInput.css">
+</head>
+
+<body>
+
+<div class="container">
+    <div class="theme-toggle" onclick="toggleTheme()">🌙</div>
+    <h2>✨ Create Account</h2>
+    <p class="subtitle">Join your gaming world 🚀</p>
+
+    <form id="signupForm">
+
+        <div class="input-box">
+            <input type="text" id="name" placeholder="Full Name" required>
+        </div>
+
+        <div class="input-box">
+            <input type="email" id="email" placeholder="Email Address" required>
+        </div>
+
+        <div class="input-box">
+            <input type="tel" id="phone" placeholder="Enter phone number" required>
+        </div>
+
+        <div class="input-box">
+            <input type="text" id="username" placeholder="Username" required>
+        </div>
+
+        <div class="input-box">
+            <input type="password" id="password" placeholder="Password" required>
+        </div>
+
+        <button type="submit" class="main-btn">Sign Up</button>
+
+    </form>
+
+    <div class="divider">
+        <span>OR</span>
+    </div>
+
+    <button class="google-btn" onclick="googleLogin()">
+        <img src="https://cdn-icons-png.flaticon.com/512/281/281764.png">
+        Continue with Google
+    </button>
+
+    <p class="link" onclick="goLogin()">Already have an account? <b>Login</b></p>
+    <p id="message" class="message"></p>
+</div>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
+
+<script>
+const firebaseConfig = {
+  apiKey: "AIzaSyAmj_7phkTcikNKdPg28knwsLcBh3fzg0k",
+  authDomain: "gamez-e3b7a.firebaseapp.com",
+  projectId: "gamez-e3b7a",
+  storageBucket: "gamez-e3b7a.firebasestorage.app",
+  messagingSenderId: "520186686691",
+  appId: "1:520186686691:web:ae7b8d1608af7e33e669d6",
+  measurementId: "G-RJVSGWDZM2"
+};
+
+firebase.initializeApp(firebaseConfig);
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+(function(){
+    emailjs.init("7DkD3Gwp_tNHh89nY");
+})();
+</script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@18.1.1/build/js/intlTelInput.min.js"></script>
+
+<script>
+const phoneInput = document.querySelector("#phone");
+
+const iti = window.intlTelInput(phoneInput, {
+    initialCountry: "in",
+    separateDialCode: true,
+    preferredCountries: ["in", "us", "gb"]
+});
+</script>
+
+
+<script src="auth.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

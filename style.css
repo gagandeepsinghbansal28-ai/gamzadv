@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.container {
+    width: 370px;
+    padding: 35px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    text-align: center;
+    color: white;
+    box-shadow: 
+        0 8px 32px rgba(0,0,0,0.4),
+        inset 0 0 10px rgba(255,255,255,0.05);
+    animation: fadeIn 0.7s ease-in-out;
+    transition: 0.3s;
+}
+
+.container:hover {
+    transform: translateY(-3px);
+}
+
+
+h2 {
+    margin-bottom: 5px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.subtitle {
+    font-size: 14px;
+    margin-bottom: 20px;
+    opacity: 0.75;
+}
+
+
+.input-box {
+    margin: 12px 0;
+}
+
+
+input {
+    width: 100%;
+    padding: 13px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background: rgba(255,255,255,0.15);
+    color: white;
+    transition: all 0.3s ease;
+}
+
+
+input::placeholder {
+    color: rgba(255,255,255,0.7);
+}
+
+
+input:focus {
+    background: rgba(255,255,255,0.25);
+    box-shadow: 0 0 10px rgba(255,255,255,0.4);
+}
+
+
+.main-btn {
+    width: 100%;
+    padding: 13px;
+    margin-top: 10px;
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    border: none;
+    border-radius: 12px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.main-btn:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+
+.divider {
+    margin: 22px 0;
+    position: relative;
+    text-align: center;
+}
+
+.divider span {
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+
+.google-btn {
+    width: 100%;
+    padding: 11px;
+    background: white;
+    border: none;
+    border-radius: 12px;
+    color: #444;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.google-btn img {
+    width: 20px;
+}
+
+.google-btn:hover {
+    transform: scale(1.05);
+    background: #f5f5f5;
+}
+
+
+.link {
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 14px;
+    opacity: 0.9;
+    transition: 0.3s;
+}
+
+.link:hover {
+    opacity: 1;
+}
+
+.link b {
+    color: #ffd369;
+}
+
+
+.message {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #ffb3b3;
+}
+
+
+.iti {
+    width: 100%;
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.iti__country-list {
+    background: rgba(20, 20, 20, 0.95) !important;
+    color: white !important;
+    border-radius: 10px;
+    border: none;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+
+.iti__country {
+    padding: 10px;
+    transition: 0.2s;
+}
+
+
+.iti__country:hover {
+    background: #ff416c;
+    color: white;
+}
+
+
+.iti__highlight {
+    background: #ff4b2b !important;
+}
+
+
+.iti__country-name,
+.iti__dial-code {
+    color: white !important;
+}
+
+
+
+body,
+.container,
+input,
+.google-btn {
+    transition: all 0.4s ease-in-out;
+}
+
+
+.theme-toggle {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    cursor: pointer;
+    font-size: 18px;
+    background: rgba(255,255,255,0.1);
+    padding: 8px 10px;
+    border-radius: 50%;
+    transition: all 0.4s ease;
+}
+
+
+.theme-toggle.rotate {
+    transform: rotate(180deg) scale(1.1);
+}
+
+
+body.light-mode {
+    background: linear-gradient(135deg, #e3f2fd, #ffffff);
+}
+
+body.light-mode .container {
+    background: rgba(255,255,255,0.8);
+    color: #222;
+}
+
+body.light-mode input {
+    background: rgba(0,0,0,0.05);
+    color: #222;
+}
+
+body.light-mode input::placeholder {
+    color: rgba(0,0,0,0.5);
+}
+
+body.light-mode .google-btn {
+    background: #f1f1f1;
+}

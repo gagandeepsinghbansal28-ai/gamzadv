@@ -1,0 +1,328 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+html {
+  overflow-y: scroll;
+  scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a, #020617);
+    color: #f5f5f5;
+}
+
+/* HEADER */
+header {
+    background: rgba(10, 10, 20, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+header h1 {
+    margin-bottom: 10px;
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+
+/* NAVBAR */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    font-weight: bold;
+    position: relative;
+    transition: 0.3s;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background: #ff4b2b;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: radial-gradient(circle at center, #1e293b, #020617);
+    box-shadow: inset 0 0 50px rgba(0,0,0,0.6);
+}
+
+/* GALLERY */
+.gallery {
+    padding: 50px 20px;
+    background: linear-gradient(180deg, #020617, #111827);
+}
+
+.gallery h3 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+}
+
+/* GAME GRID */
+.game-grid {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* GAME CARD */
+.game-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    width: 220px;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.game-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 15px 40px rgba(255, 75, 43, 0.4);
+}
+
+.game-card img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.game-card:hover img {
+    transform: scale(1.08);
+}
+
+/* BUTTON */
+button {
+    margin-top: 12px;
+    padding: 12px 18px;
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(255, 65, 108, 0.4);
+}
+
+button:hover {
+    transform: scale(1.07);
+    box-shadow: 0 8px 20px rgba(255, 75, 43, 0.7);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(10,10,20,0.9);
+    font-size: 14px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* IMAGE */
+.bgimage{
+    padding-left: 100px;
+    width: 1080px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.bgimage:hover{
+    transform: scale(1.02);
+}
+
+/* SEARCH BAR */
+.custom-search-bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 40px auto;
+    padding: 16px 26px;
+    max-width: 720px;
+    backdrop-filter: blur(15px);
+    background: rgba(20, 20, 30, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+    position: relative;
+}
+
+/* INPUT */
+.search-input {
+    flex: 1;
+    padding: 14px 48px 14px 42px;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.06);
+    color: #fff;
+    outline: none;
+    transition: all 0.3s;
+}
+
+.search-input::placeholder {
+    color: #aaa;
+}
+
+.search-input:focus {
+    box-shadow: 0 0 15px rgba(255, 92, 88, 0.6);
+    background-color: rgba(255, 255, 255, 0.09);
+}
+
+/* SEARCH BUTTON */
+.search-button {
+    padding: 14px 28px;
+    background: linear-gradient(to right, #ff416c, #ff4b2b);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(255, 65, 108, 0.5);
+}
+
+.search-button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 25px rgba(255, 75, 43, 0.8);
+}
+
+/* SEARCH ICON */
+.custom-search-bar::before {
+    content: "🔍";
+    position: absolute;
+    left: 30px;
+    font-size: 18px;
+    color: #bbb;
+}
+
+/* FOOTER */
+.gamz-footer {
+    background: #020617;
+    padding: 25px 10px;
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin-top: 40px;
+}
+
+.gamz-footer p {
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+/* ================= PAGE TRANSITIONS ================= */
+
+/* Initial hidden state */
+body {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: pageEnter 0.6s ease forwards;
+}
+
+/* Page load animation */
+@keyframes pageEnter {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Page exit animation */
+.fade-out {
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: all 0.4s ease;
+}
+
+/* Smooth link hover feel */
+a {
+    transition: all 0.3s ease;
+}
+
+/* Optional loader screen */
+#page-loader {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: #020617;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+/* Loader animation */
+.loader {
+    width: 50px;
+    height: 50px;
+    border: 5px solid rgba(255,255,255,0.1);
+    border-top: 5px solid #ff4b2b;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ================= TYPING LOGO ================= */
+
+.typing-logo {
+    font-size: 2.2rem;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* Blinking cursor */
+.cursor {
+    display: inline-block;
+    margin-left: 5px;
+    color: #ff4b2b;
+    animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+    0%, 50%, 100% { opacity: 1; }
+    25%, 75% { opacity: 0; }
+}
+
+/* Glow effect */
+.typing-logo span {
+    text-shadow: 0 0 10px rgba(255, 75, 43, 0.8),
+                 0 0 20px rgba(255, 75, 43, 0.5);
+}

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GamZ -Buy Games Online</title>
+    <link rel="stylesheet" href="INDEX.CSS">
+</head>
+<body>
+    <header>
+        <h1 class="typing-logo">
+    <span id="logo-text"></span>
+    <span class="cursor">|</span>
+</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gamepage.html"></a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="PP.html">Privacy Policy</a></li>
+                <li><a href="TC.html">Terms & Conditions</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Level Up Your Play - Discover, Buy & Instantly Access Top Online Games!</h2>
+        
+        <p>Download. Play. Dominate</p>
+    </section>
+
+
+
+   <section class="gallery">
+    <h3>Top-Releases Games</h3>
+    <div class="game-grid">
+
+        <div class="game-card" data-name="Neon Drift Legends">
+            <img src="pics\AI\neon.png" alt="Game 1">
+            <p>Neon Drift Legends</p>
+            <!-- <button onclick="location.href='checkout.html?game=Neon Drift Legends&price='">Buy Now</button> -->
+             <button id="payButton">Buy Now</button>
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script>
+  var options = {
+    "key": "rzp_live_RgUoWoYVKfJUkN", // from Razorpay dashboard
+    "amount": 120000, // amount in paise (49900 = ₹499)
+    "currency": "INR",
+    "name": "Gamz Adventure Store",
+    "description": "Payment for Game #1",
+    "image": "https://your-website.com/logo.png",
+    "handler": function (response) {
+      // Redirect after successful payment
+      window.location.href = "D:\GamZ\cart2.html";
+    },
+    "prefill": {
+      "name": "",
+      "email": ""
+    },
+    "theme": {
+      "color": "#3399cc"
+    }
+  };
+
+  document.getElementById('payButton').onclick = function(e){
+    var rzp1 = new Razorpay(options);
+    rzp1.open();
+    e.preventDefault();
+  }
+</script>
+        </div>
+
+        <div class="game-card" data-name="Turbo Street Rush">
+            <img src="pics\AI\turbo.png" alt="Game 2">
+            <p>Turbo Street Rush</p>
+            <button onclick="location.href='checkout.html?game=Turbo Street Rush&price=2000'">Buy Now</button>
+         
+        </div>
+
+        <div class="game-card" data-name="Midnight Circuit X">
+            <img src="pics\AI\mid.png" alt="Game 3">
+            <p>Midnight Circuit X</p>
+            <button onclick="location.href='checkout.html?game=Midnight Circuit X&price=1800'">Buy Now</button>
+        </div>
+
+        <div class="game-card" data-name="Nitro Ridge Rally">
+            <img src="pics\AI\nitro.png" alt="Game 4">
+            <p>Nitro Ridge Rally</p>
+            <button onclick="location.href='checkout.html?game=Nitro Ridge Rally&price=1500'">Buy Now</button>
+        </div>
+
+        <div class="game-card" data-name="Hyper City Racers">
+            <img src="pics\AI\hyper.png" alt="Game 5">
+            <p>Hyper City Racers</p>
+            <button onclick="location.href='checkout.html?game=Hyper City Racers&price=1900'">Buy Now</button>
+        </div>
+
+        <div class="game-card" data-name="Frontline Havoc">
+            <img src="pics\AI\havoc.png" alt="Game 6">
+            <p>Frontline Havoc</p>
+            <button onclick="location.href='checkout.html?game=Frontline Havoc&price=800'">Buy Now</button>
+        </div>
+
+        <div class="game-card" data-name="Voidstrike Ops">
+            <img src="pics\AI\ops.png" alt="Game 7">
+            <p>Voidstrike Ops</p>
+            <button onclick="location.href='checkout.html?game=Voidstrike Ops&price=2000'">Buy Now</button>
+        </div>
+
+        <div class="game-card" data-name="Urban Siege Zero">
+            <img src="pics\AI\urban.png" alt="Game 8">
+            <p>Urban Siege Zero</p>
+            <button onclick="location.href='checkout.html?game=Urban Siege Zero&price=1000'">Buy Now</button>
+        </div>
+
+        <div class="game-card" data-name="Titan Squad Assault">
+            <img src="pics\AI\titan.png" alt="Game 9">
+            <p>Titan Squad Assault</p>
+            <button onclick="location.href='checkout.html?game=Titan Squad Assault&price=1700'">Buy Now</button>
+        </div>
+
+        <div class="game-card" data-name="Phantom Recon Delta">
+            <img src="pics\AI\delta.png" alt="Game 10">
+            <p>Phantom Recon Delta</p>
+            <button onclick="location.href='checkout.html?game=Phantom Recon Delta&price=1850'">Buy Now</button>
+        </div>
+
+        <div class="game-card" data-name="Streetball Champions 24">
+            <img src="pics\AI\24.png" alt="Game 11">
+            <p>Streetball Champions 24</p>
+            <button onclick="location.href='checkout.html?game=Streetball Champions 24&price=1950'">Buy Now</button>
+        </div>
+
+        <div class="game-card" data-name="Pro Volley Arena">
+            <img src="pics\AI\arena.png" alt="Game 12">
+            <p>Pro Volley Arena</p>
+            <button onclick="location.href='checkout.html?game=Pro Volley Arena&price=1150'">Buy Now</button>
+        </div>
+
+        <div class="game-card" data-name="Ultimate Goal League">
+            <img src="pics\AI\goal.png" alt="Game 13">
+            <p>Ultimate Goal League</p>
+            <button onclick="location.href='checkout.html?game=Ultimate Goal League&price=1050'">Buy Now</button>
+        </div>
+
+  
+        <div class="game-card" data-name="Turbo Table Tennis">
+            <img src="pics\AI\tennis.png" alt="Game 14">
+            <p>Turbo Table Tennis</p>
+            <button onclick="location.href='checkout.html?game=Turbo Table Tennis&price=1540'">Buy Now</button>
+        </div>
+
+        <div class="game-card" data-name="All-Star Bowling Nights">
+            <img src="pics\AI\ALL.png" alt="Game 15">
+            <p>All-Star Bowling Nights</p>
+            <button onclick="location.href='checkout.html?game=All-Star Bowling Nights&price=640'">Buy Now</button>
+        </div>
+
+         <div class="game-card" data-name="Metro Train Manager">
+            <img src="pics\AI\metro.png" alt="Game 16">
+            <p>Metro Train Manager</p>
+            <button onclick="location.href='checkout.html?game=Metro Train Manager&price=2900'">Buy Now</button>
+        </div>
+
+         <div class="game-card" data-name="Cargo Truck Tycoon">
+            <img src="pics\AI\TRUCK.png" alt="Game 17">
+            <p>Cargo Truck Tycoon</p>
+            <button onclick="location.href='checkout.html?game=Cargo Truck Tycoon&price=2000'">Buy Now</button>
+        </div>
+
+         <div class="game-card" data-name="Island Farm Frontier">
+            <img src="pics\AI\farm.png" alt="Game 18">
+            <p>Island Farm Frontier</p>
+            <button onclick="location.href='checkout.html?game=Island Farm Frontier&price=2550'">Buy Now</button>
+        </div>
+
+         <div class="game-card" data-name="City Builder Origins">
+            <img src="pics\AI\origin.png" alt="Game 19">
+            <p>City Builder Origins</p>
+            <button onclick="location.href='checkout.html?game=City Builder Origins&price=2450'">Buy Now</button>
+        </div>
+
+         <div class="game-card" data-name="Deep Sea Harbor Sim">
+            <img src="pics\AI\sim.png" alt="Game 20">
+            <p>Deep Sea Harbor Sim</p>
+            <button onclick="location.href='checkout.html?game=Deep Sea Harbor Sim&price=2200'">Buy Now</button>
+        </div>
+
+    
+    </div>
+</section>
+
+            </div>
+        </div>
+    </div>
+    
+</section>
+    <footer class="gamz-footer">
+    <p>© 2025 GamZ. All rights reserved.</p>
+    <p>GAGANDEEP SINGH BANSAL</p>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const text = "GamZ";
+    let i = 0;
+
+    function typeEffect() {
+        if (i < text.length) {
+            document.getElementById("logo-text").innerHTML += text.charAt(i);
+            i++;
+            setTimeout(typeEffect, 150);
+        } else {
+            setTimeout(() => {
+                document.getElementById("logo-text").innerHTML = "";
+                i = 0;
+                typeEffect();
+            }, 1500);
+        }
+    }
+
+    typeEffect();
+});
+</script>
+
+</body>
+</html>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const searchBar = document.createElement('div');
+    searchBar.className = 'custom-search-bar';
+
+    const input = document.createElement('input');
+    input.type = 'text';
+    input.placeholder = 'Search games...';
+    input.id = 'searchInput';
+    input.className = 'search-input';
+
+    const button = document.createElement('button');
+    button.innerText = 'Search';
+    button.className = 'search-button';
+
+    searchBar.appendChild(input);
+    searchBar.appendChild(button);
+
+    const header = document.querySelector('header');
+    header.parentNode.insertBefore(searchBar, header.nextSibling);
+
+    button.addEventListener('click', searchGames);
+    input.addEventListener('input', searchGames);
+});
+
+function searchGames() {
+    const input = document.getElementById('searchInput').value.toLowerCase();
+    const cards = document.querySelectorAll('.game-card');
+
+    cards.forEach(card => {
+        const name = card.getAttribute('data-name')?.toLowerCase() || '';
+        if (name.includes(input)) {
+            card.style.display = 'block';
+        } else {
+            card.style.display = 'none';
+        }
+    });
+}
+</script>
